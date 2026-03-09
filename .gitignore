@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+venv/
+env/
+ENV/
+
+# Data & Logs
+01_data/raw/
+01_data/processed/
+01_data/models/*.pkl
+05_tests/logs/
+05_tests/backtest_results/
+04_communication/*.json
+04_communication/*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sensitive
+*.log
+*.csv
